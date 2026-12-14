@@ -1,10 +1,12 @@
 # Early Driving Risk Recognition via Interval-Conditioned Learning and Semantics-Gated Hard Negative Supervision
 
-## Abstract
+## Overview
 
-Traffic accident prediction aims to identify potential hazards from incomplete driving videos, including whether the collision is imminent, how the risk evolves and how soon the accident is expected. Many existing methods select hard negatives by response score, which cannot distinguish frames genuinely related to an accident from safe frames that merely respond strongly, so normal safe frames are suppressed as hazards and false alarms rise. Therefore, this paper proposes a semantically selective event-time risk learning framework. Specifically, a hierarchical temporal risk representation combines short-term future risk estimation with historical risk evolution modeling to describe the risk indicated by current observations and its evolution over time. And then, we design an event-time hierarchical risk branch to model risk across different accident-proximity stages. The branch combines short-term future risk estimation, historical risk evolution modeling, and an auxiliary multi-interval classification task, and uses stop-gradient to avoid auxiliary gradients interfering with the main accident risk estimate. Finally, a frozen event-time risk teacher and a vision-language model are used to construct offline semantically selective hard-negative supervision, together with a time-aware pre-accident response preservation constraint. The proposed method improves the relevance of hard-negative supervision while preserving responses to genuine pre-accident states. Extensive experiments on public datasets show that our method can improve the early recognition ability of accident-approaching states and the frame-level risk discrimination ability, without requiring the vision-language model during online inference. On DADA-2000, our method achieves an AUC of 0.7261 and an mTTA of 3.377 s, while maintaining negligible additional online inference cost.
+Traffic accident prediction aims to identify potential hazards from incomplete driving videos, including whether the collision is imminent, how the risk evolves, and how soon the accident is expected. Many existing methods select hard negatives by response score, which cannot effectively distinguish accident-related frames from safe frames that merely respond strongly.
 
-**Keywords:** Accident anticipation, Hard-negative supervision, Event-time risk modeling, Vision-language model.
+To address this issue, we propose an early driving risk recognition method based on interval-conditioned learning and semantics-gated hard negative supervision. The proposed method models temporal risk evolution across different accident-proximity stages and introduces semantically selective hard-negative supervision to improve risk discrimination while preserving responses to genuine pre-accident states.
+
+Experiments on public datasets demonstrate that the proposed method improves early risk recognition and frame-level risk discrimination without requiring the vision-language model during online inference.
 
 ## Installation
 
