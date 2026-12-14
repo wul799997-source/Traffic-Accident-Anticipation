@@ -25,20 +25,17 @@ Only offline Qwen supervision generation requires these additional packages:
 python -m pip install transformers==5.12.1 accelerate==1.14.0
 ```
 
-`requirements.txt` records the reference core versions, not a complete lockfile.
-Fresh installation, other platforms and CPU training have not received the same
-runtime coverage. Stage 3 and evaluation do not require Qwen or Transformers.
+`requirements.txt` records the reference core dependency versions.
+Stage 3 and evaluation do not require Qwen or Transformers.
 
 ## Data and Resources
 
-Obtain data under the providers' terms; no datasets or weights are bundled:
+Obtain datasets from their providers and follow their access and usage terms:
 
 - **DADA-2000**: [provider](https://github.com/JWFangit/LOTVS-DADA) and
   [compatible processed-data instructions](https://github.com/Cogito2012/DRIVE#datasets).
 - **DAD**: [official project](https://aliensunmin.github.io/project/dashcam/) and
   [data/annotation instructions](https://github.com/smallcorgi/Anticipating-Accidents#dataset--features).
-  The paper specifies cross-dataset evaluation, but this release has **no validated
-  DAD adapter or evaluation protocol**. Do not use DAD with the DADA-only reader.
 
 The default root `data/DADA-2000/` requires the compatible **preprocessed** videos,
 coordinates and split lists, not raw full-length source videos:
@@ -53,9 +50,8 @@ data/DADA-2000/
 └── testing/      # testing.txt and the same subdirectories
 ```
 
-Provide your own nonempty split lists at the paths above. No experimental split,
-fixed sample count or reference list checksum is bundled. Each UTF-8 list contains
-one clip per line, with five whitespace-separated columns:
+Prepare nonempty training, validation and testing lists at the paths above.
+Each UTF-8 list contains one clip per line, with five whitespace-separated columns:
 
 ```text
 source_id label start_frame end_frame accident_frame
@@ -72,11 +68,7 @@ Keep onset timestamps in the original 30-fps frame indexing, without rounding
 them to the sampled grid.
 
 Training and validation retain all supplied rows; test evaluation retains the
-first row for each `(source_id, label)` in supplied order. **This is the evaluation
-selection rule, not random split generation.** Users choose split membership and
-must check independence at the original-video level. Only the lists needed by a
-stage are read; test inference does not require training/validation lists.
-See [preprocessing details](docs/reproducibility.md#data-protocol).
+first row for each `(source_id, label)` in supplied order.
 
 Configure resource paths once:
 
@@ -102,7 +94,7 @@ python -B scripts/check_resources.py --stage temporal --check-files
 
 JSON paths resolve relative to the JSON file; CLI paths resolve from the repository
 root and override JSON values. Select another file with `--resources path/to/resources.json`.
-Do not commit local resource bindings. Keep existing data at its current location;
+Keep existing data at its current location;
 set `dataset` or `--dataset` rather than moving or preprocessing it again.
 
 Obtain base weights through [DRIVE's pretrained-model instructions](https://github.com/Cogito2012/DRIVE#testing).
@@ -115,11 +107,9 @@ requires torchvision's VGG16 cache; prepare it on an online machine before offli
 python -c 'from torchvision.models import vgg16, VGG16_Weights; vgg16(weights=VGG16_Weights.IMAGENET1K_V1)'
 ```
 
-Keep the Torch Hub cache outside the repository. **Exact paper-specific checkpoint
-and supervision downloads are pending author release.** Upstream links do not
-guarantee the exact experimental bytes. Legacy artifacts require their original
-byte-identical YAML selected through `config` or `--config`; do not bypass strict
-hash checks. See [artifact compatibility](docs/reproducibility.md#artifact-compatibility).
+Keep the Torch Hub cache outside the repository. Checkpoints and supervision
+caches must match their recorded frontend configuration. Select the corresponding
+YAML through `config` or `--config` when loading existing artifacts.
 
 ## Training
 
@@ -141,14 +131,6 @@ python -B train.py --stage joint \
   --output_dir runs/joint --epochs 50 \
   --micro_batch_size 4 --grad_accum_steps 8 --device cuda:0
 ```
-
-With compatible Stage 1 weights and HN already configured, run only Stage 3.
-Joint training is the default stage. Defaults are effective batch size 32,
-AdamW, learning rate `1e-4`, weight decay `1e-5`, gradient clip `5`, and seed `2026`.
-MLNet and fixation components stay frozen; the accident encoder and student risk
-modules are jointly optimized. Teacher/Qwen supervision remains fixed and offline.
-[Detailed training scope and objective](docs/reproducibility.md#training-graph)
-describe the optimized modules and fixed reference mapping.
 
 Optional fixed-observation acceleration preserves the trainable student graph:
 
@@ -205,23 +187,15 @@ python -I -B -m unittest discover -s tests -v
 Use `train.py --help`, `train.py --stage temporal --help`,
 `train.py --stage semantic --help` and `test.py --help` for argument details.
 
-## Code and Reproducibility
+## Repository Structure
 
 `models/`, `datasets/`, `losses/` and `utils/` contain the method and runtime;
 `scripts/` contains stage/cache workflows and correctness diagnostics; `tests/`
 contains executable contracts. `configs/frontend.yml` specifies the observation
 frontend and pretrained dimensions. `configs/cache_relocation_reference.json`
-pins supported cache import profiles, not dataset membership. Actual user-list
-hashes are generated per run to protect supervision, cache and resume alignment;
-there is no hard-coded reference split. Rebuild supervision/caches after changing
-their input lists, and start a new run rather than silently resuming on new data.
-
-No supplied split is asserted to reproduce the paper's experimental partition.
-The historical semantic cache retained all candidates, and not all paper
-results/artifacts or DAD experiments are reproduced.
-See [protocols, compatibility and limitations](docs/reproducibility.md).
-Performance values in the abstract are reported by the manuscript; this source-only
-release does not establish independent reproduction of those results.
+pins supported cache import profiles. Runtime fingerprints protect supervision,
+cache and checkpoint alignment. If input lists change, generate matching
+supervision/caches and start a new run.
 
 ## Citation
 
@@ -232,9 +206,6 @@ release does not establish independent reproduction of those results.
   note   = {Manuscript}
 }
 ```
-
-This entry reflects the current manuscript; update it when publication details
-become available.
 
 ## License
 

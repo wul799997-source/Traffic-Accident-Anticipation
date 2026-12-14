@@ -41,10 +41,3 @@ must also be retained.
   [official project](https://aliensunmin.github.io/project/dashcam/) and
   [authors' data instructions](https://github.com/smallcorgi/Anticipating-Accidents#dataset--features).
   Provider terms govern access/redistribution, not this code's MIT license.
-- MLNet/DRIVE initialization weights, paper-specific checkpoints and semantic
-  caches are excluded. Their exact provenance and redistribution rights require
-  author confirmation; upstream code licensing does not establish asset rights.
-
-Required third-party attributions remain visible during anonymous review and do
-not identify the submitting authors. Authors must confirm their authority to
-release new contributions and any future bundled assets.
