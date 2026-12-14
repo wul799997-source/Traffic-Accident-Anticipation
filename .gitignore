@@ -1,0 +1,40 @@
+# Python and local development environment
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# User-specific resource bindings and credentials
+resources.local.json
+*.local.json
+*.local.yml
+.env
+.env.*
+
+# External assets and generated experiments
+data/
+resources/
+runs/
+output/
+checkpoints/
+logs/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.log
+*.jsonl
+*.zip
+*.tar
+*.tar.gz

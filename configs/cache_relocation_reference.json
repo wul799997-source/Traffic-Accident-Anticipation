@@ -1,0 +1,102 @@
+{
+  "schema": "paper_cache_relocation_reference_v2",
+  "source_snapshots": [
+    {
+      "src/enviroment.py": "8b10512da5406c5a685f2b1324099af7f9f9d35a5df6f7e2e99c5e945f5b376a",
+      "src/TorchFovea.py": "d7f063bac0d9ecb53e15706a8aa7ce3b8e0e3195ae02ba68cd69d28bbde3462a",
+      "src/saliency/mlnet.py": "4a0af1aaca0962dc570faf592dce133e51441e25b923eba71d5b98ec36666268",
+      "src/data_transform.py": "ee7557b378982a0e3fc11245ab6d021b5924aa97b8366d2182c01728b85e82c9",
+      "src/DADA2KS.py": "eea7b6c844120a2694f8c3f1e5ed21094482d85f4b6dccbfda5ae523a13c8111",
+      "src/paper_stage1_dataset.py": "4b362d85c42749da2f1e1c6ca828003d866a60c847e6fd5af90c5707bff96201",
+      "RLlib/SAC/agents.py": "06ae9218bfa5cb544e6a79257a79c2f52fd845bebb7e49cfbe9e62a508aea2c4",
+      "01_train_time_risk_init.py": "71275820ec6824d17c8ea74651e099f441f4416cf05c8daac21e7163336c6018"
+    },
+    {
+      "models/frontend/environment.py": "0c1341fa33a4d00a87cf1d5f04f2d2010a8c3e23c5c1f6b1a716ec812c2bf09d",
+      "models/frontend/fovea.py": "8653fd65fc806f68904b262ce5fdabc5d36e7c41baa665d84a7d32495c4b1b35",
+      "models/frontend/mlnet.py": "c5614008d60a0c1e8d0bfb3391527abb0ab90e768ddd6409f1cba16d3bbf26bf",
+      "datasets/transforms.py": "986d3cdffc04d87ab60d54541b68b71fc85b3956309bc36f6656ec543be8909b",
+      "datasets/dada_base.py": "f68a534c7a8abfd489c3e32ee239cfc4f6f84ca1bac25e1ec3812d4bfc9084db",
+      "datasets/dada2000.py": "59eb9e25fed2332a3fe4855046f2d3bf0a7ce42250ab8c37b738d6c53fc6c0f5",
+      "models/frontend/sac/agents.py": "fad8d7e47347cb21c7988602bd0a63cf4d568f43961d86e62d4892ae9f29be67",
+      "models/frontend/sac/sac.py": "da8262cc7046420f0a2cbbe487a209b670918f288d4cd618a4993b01bdf2ff34",
+      "utils/runtime.py": "2147a25ba9a88b93793d79d4b4e8fa968b1367c5ed572a998af92c176b08d641"
+    },
+    {
+      "models/frontend/environment.py": "0c1341fa33a4d00a87cf1d5f04f2d2010a8c3e23c5c1f6b1a716ec812c2bf09d",
+      "models/frontend/fovea.py": "8653fd65fc806f68904b262ce5fdabc5d36e7c41baa665d84a7d32495c4b1b35",
+      "models/frontend/mlnet.py": "2ab5a1d8fe6b9d7848f88bf20d9c2a9c74af92d780371b06a304d0ed67bb2397",
+      "datasets/transforms.py": "cc123859b8c86288c5333379bad745a7254887a49b0e80a43e83e616a3f2d66e",
+      "datasets/dada_base.py": "f68a534c7a8abfd489c3e32ee239cfc4f6f84ca1bac25e1ec3812d4bfc9084db",
+      "datasets/dada2000.py": "59eb9e25fed2332a3fe4855046f2d3bf0a7ce42250ab8c37b738d6c53fc6c0f5",
+      "models/frontend/sac/agents.py": "fad8d7e47347cb21c7988602bd0a63cf4d568f43961d86e62d4892ae9f29be67",
+      "models/frontend/sac/sac.py": "da8262cc7046420f0a2cbbe487a209b670918f288d4cd618a4993b01bdf2ff34",
+      "utils/runtime.py": "2147a25ba9a88b93793d79d4b4e8fa968b1367c5ed572a998af92c176b08d641"
+    },
+    {
+      "models/frontend/environment.py": "0c1341fa33a4d00a87cf1d5f04f2d2010a8c3e23c5c1f6b1a716ec812c2bf09d",
+      "models/frontend/fovea.py": "8653fd65fc806f68904b262ce5fdabc5d36e7c41baa665d84a7d32495c4b1b35",
+      "models/frontend/mlnet.py": "2ab5a1d8fe6b9d7848f88bf20d9c2a9c74af92d780371b06a304d0ed67bb2397",
+      "datasets/transforms.py": "cc123859b8c86288c5333379bad745a7254887a49b0e80a43e83e616a3f2d66e",
+      "datasets/dada_base.py": "26e019b72da26aff446aedd9c9f6df08f410612af680cbed4fdaddee4dcb35df",
+      "datasets/dada2000.py": "59eb9e25fed2332a3fe4855046f2d3bf0a7ce42250ab8c37b738d6c53fc6c0f5",
+      "models/frontend/sac/agents.py": "fad8d7e47347cb21c7988602bd0a63cf4d568f43961d86e62d4892ae9f29be67",
+      "models/frontend/sac/sac.py": "da8262cc7046420f0a2cbbe487a209b670918f288d4cd618a4993b01bdf2ff34",
+      "utils/runtime.py": "2147a25ba9a88b93793d79d4b4e8fa968b1367c5ed572a998af92c176b08d641"
+    },
+    {
+      "models/frontend/environment.py": "c8556b79a690f1324ef5192a24ae37c3f65b41c882e43e649ad20387e922cf55",
+      "models/frontend/fovea.py": "8653fd65fc806f68904b262ce5fdabc5d36e7c41baa665d84a7d32495c4b1b35",
+      "models/frontend/mlnet.py": "c2957b299af8f9cf1dac94e05241f722270dd0fb3a38644cc06cf8cb612417c9",
+      "datasets/transforms.py": "cc123859b8c86288c5333379bad745a7254887a49b0e80a43e83e616a3f2d66e",
+      "datasets/dada_base.py": "dd17a4b0716de21201cd212a7a8da36b4e77efcae4ebf0cbfbc2f068ac78851b",
+      "datasets/dada2000.py": "59eb9e25fed2332a3fe4855046f2d3bf0a7ce42250ab8c37b738d6c53fc6c0f5",
+      "models/frontend/sac/agents.py": "0213f90aff34d47a8d4b384835d95e0923e9f2c32ed459d474961c7bb67ebfd3",
+      "models/frontend/sac/sac.py": "c204fa7dcfe1d0743b2e46ecd5524e46dcae422faf01399491704c0b759a322b",
+      "utils/runtime.py": "0644fafb82d0dfc9aa8c671a33c066b5f619d6e4a4c777d837c4d2d19e7ac50f"
+    }
+  ],
+  "profiles": [
+    {
+      "id": "static_mlnet_rae_v1",
+      "module_ast_sha256": {
+        "src/enviroment.py": "0b22cc4c851f42e8f610c90ecb32417357fdb1538f5f2aeca4c1272fe7cf1c90",
+        "src/TorchFovea.py": "fdd9bf1d1bc2ee17fa362af0cbe21e7167f04db2a8b26cda9a0bb95fb2d8e35c",
+        "src/saliency/mlnet.py": "cda7adc09e20dd6943f0e3fec72779075fc5325580b509d0ea022972d2671bef",
+        "src/data_transform.py": "e4d9a1a9e91b6ffa03ab3c02e23f5d11a1d1eb779c9793a86fc4691e879c3731",
+        "src/DADA2KS.py": "b13e8f09cfb62838ae76c12ad0d0acb9c54f7649d3375c67afcbc90990c23c05",
+        "src/paper_stage1_dataset.py": "b0d85750a44fe23fea92dae0c68c5b4bc01dd48e2e35c1cc68f82ed5120178f1",
+        "RLlib/SAC/agents.py": "2133da711a95f594404266efa5488beca9d39943657faff6c33eaf73cca31cf7",
+        "RLlib/SAC/sac.py": "dfcb1e9283e2f61b1e6ef1111c2d1b0e274ae955d0ba662d8c41d6f3de829dd7",
+        "RLlib/SAC/utils.py": "870c438a03f8ff9becdc1808ba78c4d6e4cbdc1b6c41adbb23e08938b54ff31e"
+      },
+      "function_ast_sha256": {
+        "unroll_shared_states": "43faf314307c8bb5f8b48eaaac4206ecb3d86927bcc99e50cbed49b2c4846a96",
+        "configure_stage1_drive_encoder": "e2320dd171d4619cb7f4f4591acda0cea5b3ae4b8f48f266c46f7a629655ee8e",
+        "_isolate_accident_state_encoder": "9022b2d9bc425fa4e3c57c6603e1693476cfc86d7627f28aa83cce0a2bae16a0",
+        "setup_raw_video_loaders": "4b49daee2a5fa85bf266540f2e7adeee834208267f81748cb56e2ec42b00fdb8"
+      }
+    },
+    {
+      "id": "static_mlnet_user_manifests_v1",
+      "module_ast_sha256": {
+        "src/enviroment.py": "0b22cc4c851f42e8f610c90ecb32417357fdb1538f5f2aeca4c1272fe7cf1c90",
+        "src/TorchFovea.py": "fdd9bf1d1bc2ee17fa362af0cbe21e7167f04db2a8b26cda9a0bb95fb2d8e35c",
+        "src/saliency/mlnet.py": "cda7adc09e20dd6943f0e3fec72779075fc5325580b509d0ea022972d2671bef",
+        "src/data_transform.py": "e4d9a1a9e91b6ffa03ab3c02e23f5d11a1d1eb779c9793a86fc4691e879c3731",
+        "src/DADA2KS.py": "b13e8f09cfb62838ae76c12ad0d0acb9c54f7649d3375c67afcbc90990c23c05",
+        "src/paper_stage1_dataset.py": "f3d8563d136af426b1f751889f6566b3e5108d3c1f5cfbd499133d8eef20847a",
+        "RLlib/SAC/agents.py": "2133da711a95f594404266efa5488beca9d39943657faff6c33eaf73cca31cf7",
+        "RLlib/SAC/sac.py": "dfcb1e9283e2f61b1e6ef1111c2d1b0e274ae955d0ba662d8c41d6f3de829dd7",
+        "RLlib/SAC/utils.py": "870c438a03f8ff9becdc1808ba78c4d6e4cbdc1b6c41adbb23e08938b54ff31e",
+        "datasets/split_lists.py": "1e3eb0933c51ed53ecadf76ebb51c46e36c7163623b09a6ab5669e998e1983f9"
+      },
+      "function_ast_sha256": {
+        "unroll_shared_states": "43faf314307c8bb5f8b48eaaac4206ecb3d86927bcc99e50cbed49b2c4846a96",
+        "configure_stage1_drive_encoder": "e2320dd171d4619cb7f4f4591acda0cea5b3ae4b8f48f266c46f7a629655ee8e",
+        "_isolate_accident_state_encoder": "9022b2d9bc425fa4e3c57c6603e1693476cfc86d7627f28aa83cce0a2bae16a0",
+        "setup_raw_video_loaders": "7813db95d3229eadf03e202b537c14c6d7dde751e8ef145ed7e3c7eb31622747"
+      }
+    }
+  ]
+}

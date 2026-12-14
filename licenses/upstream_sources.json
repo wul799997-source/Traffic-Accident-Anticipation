@@ -1,0 +1,51 @@
+{
+  "checked": "2026-12-13",
+  "sources": [
+    {
+      "component": "DRIVE",
+      "repository": "https://github.com/Cogito2012/DRIVE",
+      "verified_revision": "505f950775969061a206cd92d2490d413cd46298",
+      "license_url": "https://raw.githubusercontent.com/Cogito2012/DRIVE/505f950775969061a206cd92d2490d413cd46298/LICENSE",
+      "license_file": "licenses/DRIVE.txt",
+      "sha256": "58f00c72c29c6d60b83df501938a3aca360013dbf2312772f98ec032b58383f3",
+      "notice": {
+        "present_at_repository_root": false,
+        "verified_http_status": 404,
+        "url": "https://raw.githubusercontent.com/Cogito2012/DRIVE/505f950775969061a206cd92d2490d413cd46298/NOTICE"
+      }
+    },
+    {
+      "component": "MLNet-Pytorch",
+      "repository": "https://github.com/immortal3/MLNet-Pytorch",
+      "verified_revision": "62ff6eab9a32fcd4bc2f5634346057431e0bd652",
+      "license_url": "https://raw.githubusercontent.com/immortal3/MLNet-Pytorch/62ff6eab9a32fcd4bc2f5634346057431e0bd652/LICENSE",
+      "license_file": "licenses/MLNet-Pytorch.txt",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "notice": {
+        "present_at_repository_root": false
+      }
+    },
+    {
+      "component": "pytorch-i3d",
+      "repository": "https://github.com/piergiaj/pytorch-i3d",
+      "verified_revision": "05783d11f9632b25fe3d50395a9c9bb51f848d6d",
+      "license_url": "https://raw.githubusercontent.com/piergiaj/pytorch-i3d/05783d11f9632b25fe3d50395a9c9bb51f848d6d/LICENSE.txt",
+      "license_file": "licenses/pytorch-i3d.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "notice": {
+        "present_at_repository_root": false
+      }
+    },
+    {
+      "component": "pytorch-soft-actor-critic",
+      "repository": "https://github.com/pranz24/pytorch-soft-actor-critic",
+      "verified_revision": "c1805660b3961694be54079a355155a5cad492f5",
+      "license_url": "https://raw.githubusercontent.com/pranz24/pytorch-soft-actor-critic/c1805660b3961694be54079a355155a5cad492f5/LICENSE",
+      "license_file": "licenses/pytorch-soft-actor-critic.txt",
+      "sha256": "78c27b7d9beeb9a355d65ad2891d5175b5a298d522b68b812ab68a550b89ed9c",
+      "notice": {
+        "present_at_repository_root": false
+      }
+    }
+  ]
+}

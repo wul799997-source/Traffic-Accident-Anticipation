@@ -1,0 +1,13 @@
+# Core dependencies from the reference Python 3.10 environment, not a lockfile.
+# Install the CUDA-specific PyTorch wheels first, as described in README.md.
+torch==2.8.0
+torchvision==0.23.0
+numpy==2.2.6
+opencv-python==4.13.0.92
+kornia==0.8.2
+tqdm==4.67.3
+gym==0.17.2
+PyYAML==6.0.3
+easydict==1.13
+scikit-learn==1.7.2
+Pillow==12.2.0

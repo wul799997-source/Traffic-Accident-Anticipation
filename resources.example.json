@@ -1,0 +1,13 @@
+{
+  "dataset": "data/DADA-2000",
+  "visual_checkpoint": "resources/pretrained/mlnet_25.pth",
+  "drive_checkpoint": "resources/pretrained/sac_epoch_50.pt",
+  "stage1_checkpoint": "runs/temporal/best_time_risk_init.pt",
+  "hn_cache": "runs/semantic/semantic_hard_negative_cache_train.npz",
+  "stage3_checkpoint": "runs/joint/best.pt",
+  "observation_cache": "runs/observations",
+  "qwen_model": "resources/pretrained/Qwen3-VL-2B-Instruct",
+  "hn_attestation": "",
+  "original_observation_cache": "",
+  "config": "configs/frontend.yml"
+}

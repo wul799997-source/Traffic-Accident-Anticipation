@@ -1,0 +1,25 @@
+ENV:
+  data_path: ./data/DADA-2000
+  batch_size: 5
+  image_shape: [330, 792]
+  input_shape: [480, 640]
+  data_aug: true
+  frame_interval: 5
+  step_size: 1
+  len_clip: 1
+  rho: 0.97
+  fusion: "static"  # the formal fixed-observation protocol
+  use_salmap: false  # set to False to speedup data loading
+  state_norm: true
+  saliency: 'MLNet'
+  env_model: ../resources/pretrained/mlnet_25.pth
+# Pretrained network dimensions only. Training optimizer settings are CLI arguments.
+SAC:
+  hidden_size: 64
+  dim_state: 128
+  dim_action_acc: 1
+  dim_action_fix: 2
+  type_acc: "Gaussian"
+  type_fix: "Gaussian"
+  arch_type: "rae"
+  dim_latent: 64
