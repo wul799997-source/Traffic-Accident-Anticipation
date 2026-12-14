@@ -48,7 +48,6 @@ data/DADA-2000/
 └── testing/      # testing.txt and the same subdirectories
 ```
 
-Prepare nonempty training, validation and testing lists at the paths above.
 Each UTF-8 list contains one clip per line, with five whitespace-separated columns:
 
 ```text

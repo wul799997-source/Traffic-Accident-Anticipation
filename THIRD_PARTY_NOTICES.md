@@ -36,7 +36,6 @@ must also be retained.
 - DADA-2000 videos, fixation annotations and split metadata are external. Obtain
   them under the [provider's terms](https://github.com/JWFangit/LOTVS-DADA) and
   [processed-data instructions](https://github.com/Cogito2012/DRIVE#datasets).
-  No dataset or local split files are bundled.
 - DAD videos and annotations are external; use the
   [official project](https://aliensunmin.github.io/project/dashcam/) and
   [authors' data instructions](https://github.com/smallcorgi/Anticipating-Accidents#dataset--features).
